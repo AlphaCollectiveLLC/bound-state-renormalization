@@ -1,0 +1,121 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\title{Bound-State Renormalization and Free-Radiation Drift from a Scalar--Electromagnetic Coupling}
+\author{Ralph Dustin Henderson \\ Independent Research}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We investigate whether a scalar field coupled to the electromagnetic sector can induce a metrological mismatch between bound-state atomic standards and free-streaming cosmological radiation. Using a minimal gauge-kinetic coupling, we show that atomic transition frequencies renormalize with the scalar field, while free photons propagate according to metric redshift. This produces a secular drift in comparisons between local atomic clocks and relic photon standards without requiring large variation in local dimensionless observables. We derive leading-order scaling relations, evaluate consistency with atomic clock constraints, and estimate the coupling strength required to reproduce the Hubble tension. The model is not presented as a complete solution, but as a diagnostic framework identifying a potentially overlooked bound--free observational asymmetry in precision cosmology.
+\end{abstract}
+\section{Introduction}
+Measurements of the Hubble constant using early-universe probes \cite{Planck2020} and late-universe observations \cite{Riess2022} exhibit a persistent $\sim 8\%$ discrepancy. This ``Hubble tension'' has motivated numerous theoretical extensions.
+We explore an alternative possibility:
+\begin{quote}
+Cosmological discrepancies may arise from evolving measurement standards rather than solely from modified expansion dynamics.
+\end{quote}
+Specifically, we investigate whether a scalar field coupled to the electromagnetic sector can produce differential scaling between bound-state atomic systems and free-streaming radiation.
+\section{Scalar--Electromagnetic Model}
+We consider:
+\begin{equation}
+\mathcal{L} =
+-\frac{1}{4} B_F(\phi) F_{\mu\nu}F^{\mu\nu}
++ \bar{\psi}(i\!\not D - m_e)\psi
++ \frac{1}{2}(\partial \phi)^2 - V(\phi)
+\end{equation}
+Near the present epoch:
+\begin{equation}
+B_F(\phi) \approx 1 + \beta_\gamma \phi
+\end{equation}
+\section{Effective Coupling}
+Canonical normalization yields:
+\begin{equation}
+e_{\text{eff}}(\phi) = \frac{e}{\sqrt{B_F(\phi)}}
+\end{equation}
+\section{Bound-State Scaling}
+\begin{equation}
+E_n \propto m_e e_{\text{eff}}^4 \Rightarrow E_n(\phi) \propto B_F^{-2}
+\end{equation}
+\begin{equation}
+\nu_{\text{atom}}(\phi) \propto B_F^{-2}
+\end{equation}
+\section{Clock Sensitivity}
+\begin{equation}
+\frac{\delta \nu}{\nu} = K_\alpha \frac{\delta \alpha}{\alpha}
+\end{equation}
+\begin{equation}
+\frac{\delta \alpha}{\alpha} \approx -\frac{1}{2} \frac{\delta B_F}{B_F}
+\end{equation}
+\section{Free-Photon Propagation}
+\begin{equation}
+\nu_\gamma(z) = \nu_{\text{emit}} (1+z)^{-1}
+\end{equation}
+Free photons do not undergo bound-state renormalization.
+\section{Observable Ratio}
+\begin{equation}
+\mathcal{R}(z,\phi) = \frac{\nu_{\text{atom}}(\phi)}{\nu_\gamma(z)} \propto B_F^{-2}(1+z)
+\end{equation}
+\section{Phenomenological Estimate}
+\begin{equation}
+\frac{H_{\text{local}}}{H_{\text{CMB}}} \approx 1.083
+\end{equation}
+\begin{equation}
+B_F^{-2} \approx 1.083 \Rightarrow \beta_\gamma \phi_0 \approx -0.039
+\end{equation}
+\section{Constraints}
+Atomic clocks constrain:
+\begin{equation}
+\left| \frac{\dot{\alpha}}{\alpha} \right| \lesssim 10^{-17} \ \text{yr}^{-1}
+\end{equation}
+This implies:
+\begin{equation}
+|\beta_\gamma \dot{\phi}| \ll 10^{-17} \ \text{yr}^{-1}
+\end{equation}
+The minimal model therefore likely requires:
+\begin{itemize}
+\item suppressed local coupling
+\item environmental dependence
+\item higher-order structure
+\end{itemize}
+\section{Testable Predictions}
+The framework suggests several observable signatures:
+\begin{itemize}
+\item Residual drift in multi-species atomic clock comparisons
+\item Differential scaling between atomic standards and astrophysical signals
+\item Possible deviations in high-redshift spectral calibration
+\item Correlated anomalies between metrology and cosmological measurements
+\end{itemize}
+These provide potential avenues for experimental validation or falsification.
+\section{Discussion}
+The central result is:
+\begin{quote}
+Bound-state systems and free radiation may respond differently to scalar-coupled electromagnetic dynamics.
+\end{quote}
+This introduces a new observational class based on metrological mismatch.
+\section{Interpretation (Optional)}
+We interpret $\phi$ as a differentiation field governing distinguishability:
+\begin{itemize}
+\item $\phi > 0$: distinguishable degrees of freedom exist
+\item $\phi \to 0$: distinguishability collapses
+\end{itemize}
+This suggests spacetime structure may be emergent.
+\section{Conclusion}
+We present a minimal framework in which scalar coupling induces a mismatch between bound-state standards and free radiation. While constrained in its simplest form, the model identifies a potentially overlooked observational structure relevant to cosmological discrepancies.
+\begin{thebibliography}{9}
+\bibitem{Planck2020}
+Planck Collaboration, Astron. Astrophys. 641, A6 (2020)
+\bibitem{Riess2022}
+Riess et al., Astrophys. J. Lett. 934, L7 (2022)
+\bibitem{Bekenstein1982}
+Bekenstein, Phys. Rev. D 25, 1527 (1982)
+\bibitem{Damour2010}
+Damour \& Donoghue, Class. Quantum Grav. 27, 202001 (2010)
+\bibitem{Rosenband2008}
+Rosenband et al., Science 319, 1808 (2008)
+\bibitem{Lange2021}
+Lange et al., Phys. Rev. Lett. 126, 011102 (2021)
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bound-State Renormalization and Free-Radiation Drift from a Scalar–Electromagnetic Coupling</title>
+  <script>
+    MathJax = {
+      tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+  <style>
+    body {
+      max-width: 48em;
+      margin: 2em auto;
+      padding: 0 1.5em;
+      font-family: "Computer Modern Serif", "Latin Modern Roman", Georgia, serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #222;
+    }
+    h1 { font-size: 1.6em; text-align: center; margin-bottom: 0.2em; }
+    .author { text-align: center; font-style: italic; margin-bottom: 0.5em; }
+    .date { text-align: center; color: #555; margin-bottom: 2em; }
+    .abstract { margin: 1.5em 2em; padding: 1em; background: #f9f9f9; border-left: 3px solid #999; }
+    .abstract h2 { font-size: 1em; margin-top: 0; }
+    h2 { font-size: 1.25em; margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: 0.2em; }
+    blockquote { margin: 1em 2em; padding: 0.5em 1em; background: #fafafa; border-left: 3px solid #bbb; font-style: italic; }
+    ul { margin: 0.5em 0; padding-left: 2em; }
+    li { margin-bottom: 0.3em; }
+    .references { font-size: 0.9em; }
+    .references ol { padding-left: 1.5em; }
+  </style>
+</head>
+<body>
+
+<h1>Bound-State Renormalization and Free-Radiation Drift<br>from a Scalar–Electromagnetic Coupling</h1>
+<p class="author">Ralph Dustin Henderson<br>Independent Research</p>
+<p class="date">March 2026</p>
+
+<div class="abstract">
+  <h2>Abstract</h2>
+  <p>We investigate whether a scalar field coupled to the electromagnetic sector can induce a metrological mismatch between bound-state atomic standards and free-streaming cosmological radiation. Using a minimal gauge-kinetic coupling, we show that atomic transition frequencies renormalize with the scalar field, while free photons propagate according to metric redshift. This produces a secular drift in comparisons between local atomic clocks and relic photon standards without requiring large variation in local dimensionless observables. We derive leading-order scaling relations, evaluate consistency with atomic clock constraints, and estimate the coupling strength required to reproduce the Hubble tension. The model is not presented as a complete solution, but as a diagnostic framework identifying a potentially overlooked bound–free observational asymmetry in precision cosmology.</p>
+</div>
+
+<h2>1. Introduction</h2>
+<p>Measurements of the Hubble constant using early-universe probes [1] and late-universe observations [2] exhibit a persistent $\sim 8\%$ discrepancy. This "Hubble tension" has motivated numerous theoretical extensions.</p>
+<p>We explore an alternative possibility:</p>
+<blockquote>Cosmological discrepancies may arise from evolving measurement standards rather than solely from modified expansion dynamics.</blockquote>
+<p>Specifically, we investigate whether a scalar field coupled to the electromagnetic sector can produce differential scaling between bound-state atomic systems and free-streaming radiation.</p>
+
+<h2>2. Scalar–Electromagnetic Model</h2>
+<p>We consider:</p>
+$$\mathcal{L} = -\frac{1}{4}\,B_F(\phi)\,F_{\mu\nu}F^{\mu\nu} + \bar{\psi}(i\!\not\!D - m_e)\psi + \frac{1}{2}(\partial\phi)^2 - V(\phi)$$
+<p>Near the present epoch:</p>
+$$B_F(\phi) \approx 1 + \beta_\gamma\,\phi$$
+
+<h2>3. Effective Coupling</h2>
+<p>Canonical normalization yields:</p>
+$$e_{\text{eff}}(\phi) = \frac{e}{\sqrt{B_F(\phi)}}$$
+
+<h2>4. Bound-State Scaling</h2>
+$$E_n \propto m_e\,e_{\text{eff}}^4 \;\Rightarrow\; E_n(\phi) \propto B_F^{-2}$$
+$$\nu_{\text{atom}}(\phi) \propto B_F^{-2}$$
+
+<h2>5. Clock Sensitivity</h2>
+$$\frac{\delta\nu}{\nu} = K_\alpha \frac{\delta\alpha}{\alpha}$$
+$$\frac{\delta\alpha}{\alpha} \approx -\frac{1}{2}\frac{\delta B_F}{B_F}$$
+<p>Different atomic species have different $K_\alpha$, enabling experimental sensitivity.</p>
+
+<h2>6. Free-Photon Propagation</h2>
+$$\nu_\gamma(z) = \nu_{\text{emit}}\,(1+z)^{-1}$$
+<p>Free photons do not undergo bound-state renormalization.</p>
+
+<h2>7. Observable Ratio</h2>
+$$\mathcal{R}(z,\phi) = \frac{\nu_{\text{atom}}(\phi)}{\nu_\gamma(z)} \propto B_F^{-2}\,(1+z)$$
+
+<h2>8. Phenomenological Estimate</h2>
+$$\frac{H_{\text{local}}}{H_{\text{CMB}}} \approx 1.083$$
+$$B_F^{-2} \approx 1.083 \;\Rightarrow\; \beta_\gamma\,\phi_0 \approx -0.039$$
+
+<h2>9. Constraints</h2>
+<p>Atomic clocks constrain:</p>
+$$\left|\frac{\dot{\alpha}}{\alpha}\right| \lesssim 10^{-17}\;\text{yr}^{-1}$$
+<p>[5, 6]. This implies:</p>
+$$|\beta_\gamma\,\dot{\phi}| \ll 10^{-17}\;\text{yr}^{-1}$$
+<p>The minimal model therefore likely requires:</p>
+<ul>
+  <li>suppressed local coupling</li>
+  <li>environmental dependence</li>
+  <li>higher-order structure</li>
+</ul>
+
+<h2>10. Testable Predictions</h2>
+<p>The framework suggests several observable signatures:</p>
+<ul>
+  <li>Residual drift in multi-species atomic clock comparisons</li>
+  <li>Differential scaling between atomic standards and astrophysical signals</li>
+  <li>Possible deviations in high-redshift spectral calibration</li>
+  <li>Correlated anomalies between metrology and cosmological measurements</li>
+</ul>
+<p>These provide potential avenues for experimental validation or falsification.</p>
+
+<h2>11. Discussion</h2>
+<p>The central result is:</p>
+<blockquote>Bound-state systems and free radiation may respond differently to scalar-coupled electromagnetic dynamics.</blockquote>
+<p>This introduces a new observational class based on metrological mismatch.</p>
+
+<h2>12. Interpretation (Optional)</h2>
+<p>We interpret $\phi$ as a differentiation field governing distinguishability:</p>
+<ul>
+  <li>$\phi > 0$: distinguishable degrees of freedom exist</li>
+  <li>$\phi \to 0$: distinguishability collapses</li>
+</ul>
+<p>This suggests spacetime structure may be emergent.</p>
+
+<h2>13. Conclusion</h2>
+<p>We present a minimal framework in which scalar coupling induces a mismatch between bound-state standards and free radiation. While constrained in its simplest form, the model identifies a potentially overlooked observational structure relevant to cosmological discrepancies.</p>
+
+<h2>References</h2>
+<div class="references">
+<ol>
+  <li>Planck Collaboration, Astron. Astrophys. <b>641</b>, A6 (2020)</li>
+  <li>Riess et al., Astrophys. J. Lett. <b>934</b>, L7 (2022)</li>
+  <li>Bekenstein, Phys. Rev. D <b>25</b>, 1527 (1982)</li>
+  <li>Damour &amp; Donoghue, Class. Quantum Grav. <b>27</b>, 202001 (2010)</li>
+  <li>Rosenband et al., Science <b>319</b>, 1808 (2008)</li>
+  <li>Lange et al., Phys. Rev. Lett. <b>126</b>, 011102 (2021)</li>
+</ol>
+</div>
+
+</body>
+</html>
